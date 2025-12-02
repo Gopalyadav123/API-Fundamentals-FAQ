@@ -1,0 +1,78 @@
+
+    /* ====== Global Style ====== */
+    body {
+      font-family: "Poppins", sans-serif;
+      margin: 0;
+      background: #f4f7fa;
+      padding: 20px;
+    }
+
+    h1 {
+      text-align: center;
+      font-size: 2.2rem;
+      margin-bottom: 25px;
+      color: #222;
+    }
+
+    .faq-container {
+      max-width: 780px;
+      margin: auto;
+    }
+
+    /* ====== FAQ BOX ====== */
+    .faq {
+      background: #fff;
+      margin-bottom: 15px;
+      border-radius: 10px;
+      padding: 18px 20px;
+      cursor: pointer;
+      transition: 0.3s ease;
+      border: 1px solid #e5e7eb;
+    }
+
+    .faq:hover {
+      transform: scale(1.01);
+      box-shadow: 0px 4px 20px rgba(0, 0, 0, 0.08);
+    }
+
+    .faq-title {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 1.1rem;
+      color: #333;
+      font-weight: 600;
+    }
+
+    .faq p {
+      margin: 0;
+    }
+
+    .faq-content {
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 0.4s ease;
+      color: #555;
+      font-size: 0.95rem;
+      padding-right: 10px;
+    }
+
+    .faq.active .faq-content {
+      margin-top: 10px;
+    }
+
+    /* Arrow Icon */
+    .arrow {
+      transition: transform 0.4s ease;
+    }
+
+    .faq.active .arrow {
+      transform: rotate(90deg);
+    }
+
+    /* Responsive */
+    @media(max-width: 600px){
+      h1 { font-size: 1.6rem; }
+      .faq-title { font-size: 1rem; }
+    }
+
